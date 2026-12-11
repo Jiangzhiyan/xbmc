@@ -66,6 +66,10 @@ Kodi is created by users for users and **we welcome every contribution**. There 
 * **Donate:** We are always happy to receive a **[donation](https://kodi.tv/contribute/donate)**. Donations are typically used for travel to attend conferences, any necessary paperwork and legal fees, and the yearly XBMC Foundation Developers Conference, where a great deal of coding and planning for the following year occurs. Donations may also be used to purchase necessary hardware and licenses for developers, along with t-shirts, stickers, and other accessories for conferences.
 * **Buy Kodi merchandise:** Purchasing Kodi gear helps just as much as a donation, and you get something in return! Checkout our **[store](https://kodi.tv/store)** for Kodi branded gear. We regularly add new products so check back often.
 
+## 在这个历史版本中查找构建说明
+
+当前分支附有与这份源码配套的平台指南。按目标系统选择 [macOS](docs/README.macOS.md)、[Linux](docs/README.Linux.md)、[Windows](docs/README.Windows.md) 或 [Android](docs/README.Android.md)。其他平台见[文档首页](docs/README.md)。查找较新的 Kodi 源码和版本时，可访问[上游仓库](https://github.com/xbmc/xbmc)。
+
 ## Building
 Kodi uses CMake as its building system but instructions are highly dependent on your operating system and target platform. Fortunately **[we've got you covered](docs/README.md)**.
 
